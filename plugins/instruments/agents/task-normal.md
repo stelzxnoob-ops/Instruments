@@ -1,6 +1,7 @@
 ---
 name: task-normal
 description: "Обычные задачи: функция, экран, endpoint, тесты, рефакторинг одного файла. Используй, когда основная модель не Sonnet 5.6."
+tools: Read, Grep, Glob, Edit, Write, Bash, Skill
 model: claude-sonnet-5-6
 effort: medium
 ---

@@ -1,6 +1,7 @@
 ---
 name: task-tiny
 description: "Крошечные правки: сдвинуть кнопку, поменять текст или цвет, опечатка, одна строка. Используй, когда основная модель дороже Haiku."
+tools: Read, Grep, Glob, Edit, Bash
 model: haiku
 effort: low
 ---

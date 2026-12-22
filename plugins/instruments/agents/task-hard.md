@@ -1,6 +1,7 @@
 ---
 name: task-hard
 description: "Сложные задачи: баг, причина которого непонятна, упавший прод, платежи, гонки, миграции данных. Используй, когда основная модель слабее Opus 5.6."
+tools: Read, Grep, Glob, Edit, Write, Bash, Skill, WebFetch, WebSearch
 model: claude-opus-5-6
 effort: high
 ---

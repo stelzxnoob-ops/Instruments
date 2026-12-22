@@ -1,6 +1,7 @@
 ---
 name: task-huge
 description: "Огромные задачи: весь проект, архитектура, переписывание модуля, многочасовая автономная работа. Используй, когда основная модель слабее Opus 5.6 или нужен effort выше."
+tools: Read, Grep, Glob, Edit, Write, Bash, Skill, WebFetch, WebSearch
 model: claude-opus-5-6
 effort: xhigh
 ---
