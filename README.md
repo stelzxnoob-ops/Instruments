@@ -16,7 +16,7 @@
 ## Что внутри
 - `plugins/instruments/` — наш плагин:
   - `skills/token-saver` — экономия лимита: модель и effort под размер задачи, минимум чтения.
-  - `agents/` — помощники `task-tiny` (Haiku), `task-normal` (Sonnet 5.6), `task-hard` (Opus 5.6), `task-huge` (Fable).
+  - `agents/` — помощники `task-tiny` (Haiku), `task-normal` (Sonnet 5.6), `task-hard` (Opus 5.6), `task-huge` (Opus 5.6, xhigh).
   - `skills/graphify` — граф кода (`graphify query/path/explain`), чтобы не читать файлы целиком.
   - `hooks/` — при старте сессии ставит `graphify` (если нет), строит/обновляет граф проекта
     в фоне, добавляет `graphify-out/` в `.gitignore` и подсказывает Claude правила graphify;
